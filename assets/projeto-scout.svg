@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="'Segoe UI', system-ui, sans-serif">
+  <!-- Imagem ilustrativa do Scout (painel de monitoramento). Não é print: o projeto está em desenvolvimento. -->
+  <rect width="800" height="500" fill="#151515"/>
+  <g stroke="#2a2a2a" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+
+  <!-- Janela do painel -->
+  <rect x="60" y="44" width="680" height="412" rx="3" fill="#1d1d1d" stroke="#333"/>
+  <path d="M60 84H740" stroke="#333"/>
+  <text x="84" y="70" fill="#f7f5f0" font-size="15" font-weight="600">Scout</text>
+  <text x="136" y="70" fill="#8a867f" font-size="13">Servidores</text>
+  <circle cx="700" cy="65" r="4" fill="#7fbf7f"/>
+  <text x="690" y="70" fill="#8a867f" font-size="12" text-anchor="end">ao vivo</text>
+
+  <!-- 3 servidores -->
+  <g font-size="12">
+    <!-- srv 1 -->
+    <rect x="84" y="104" width="196" height="124" rx="2" fill="#222" stroke="#2e2e2e"/>
+    <circle cx="100" cy="124" r="4" fill="#7fbf7f"/>
+    <text x="112" y="128" fill="#f7f5f0" font-size="13">servidor-web</text>
+    <text x="100" y="156" fill="#8a867f">CPU</text>  <rect x="140" y="148" width="124" height="6" fill="#2e2e2e"/><rect x="140" y="148" width="42" height="6" fill="#a8a49b"/>
+    <text x="100" y="182" fill="#8a867f">RAM</text>  <rect x="140" y="174" width="124" height="6" fill="#2e2e2e"/><rect x="140" y="174" width="70" height="6" fill="#a8a49b"/>
+    <text x="100" y="208" fill="#8a867f">Disco</text><rect x="140" y="200" width="124" height="6" fill="#2e2e2e"/><rect x="140" y="200" width="56" height="6" fill="#a8a49b"/>
+
+    <!-- srv 2 (alerta) -->
+    <rect x="302" y="104" width="196" height="124" rx="2" fill="#222" stroke="#f0643a"/>
+    <circle cx="318" cy="124" r="4" fill="#f0643a"/>
+    <text x="330" y="128" fill="#f7f5f0" font-size="13">banco-dados</text>
+    <text x="318" y="156" fill="#8a867f">CPU</text>  <rect x="358" y="148" width="124" height="6" fill="#2e2e2e"/><rect x="358" y="148" width="112" height="6" fill="#f0643a"/>
+    <text x="318" y="182" fill="#8a867f">RAM</text>  <rect x="358" y="174" width="124" height="6" fill="#2e2e2e"/><rect x="358" y="174" width="88" height="6" fill="#a8a49b"/>
+    <text x="318" y="208" fill="#8a867f">Disco</text><rect x="358" y="200" width="124" height="6" fill="#2e2e2e"/><rect x="358" y="200" width="64" height="6" fill="#a8a49b"/>
+
+    <!-- srv 3 -->
+    <rect x="520" y="104" width="196" height="124" rx="2" fill="#222" stroke="#2e2e2e"/>
+    <circle cx="536" cy="124" r="4" fill="#7fbf7f"/>
+    <text x="548" y="128" fill="#f7f5f0" font-size="13">servidor-arquivos</text>
+    <text x="536" y="156" fill="#8a867f">CPU</text>  <rect x="576" y="148" width="124" height="6" fill="#2e2e2e"/><rect x="576" y="148" width="26" height="6" fill="#a8a49b"/>
+    <text x="536" y="182" fill="#8a867f">RAM</text>  <rect x="576" y="174" width="124" height="6" fill="#2e2e2e"/><rect x="576" y="174" width="50" height="6" fill="#a8a49b"/>
+    <text x="536" y="208" fill="#8a867f">Disco</text><rect x="576" y="200" width="124" height="6" fill="#2e2e2e"/><rect x="576" y="200" width="98" height="6" fill="#a8a49b"/>
+  </g>
+
+  <!-- Gráfico de uso ao longo do tempo -->
+  <rect x="84" y="248" width="632" height="184" rx="2" fill="#222" stroke="#2e2e2e"/>
+  <text x="100" y="274" fill="#f7f5f0" font-size="13">Uso de CPU · banco-dados</text>
+  <g stroke="#2e2e2e">
+    <path d="M100 320H700M100 360H700M100 400H700"/>
+  </g>
+  <path d="M100 392 L140 386 L180 390 L220 378 L260 382 L300 366 L340 372 L380 350 L420 356 L460 332 L500 340 L540 318 L580 326 L620 304 L660 296 L700 290"
+        fill="none" stroke="#f0643a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M100 404 L140 400 L180 402 L220 396 L260 398 L300 392 L340 395 L380 388 L420 391 L460 384 L500 388 L540 382 L580 386 L620 380 L660 383 L700 378"
+        fill="none" stroke="#6b6862" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="560" y="262" width="140" height="22" rx="2" fill="#2a1a14" stroke="#f0643a"/>
+  <text x="630" y="277" fill="#f0643a" font-size="12" text-anchor="middle">alerta: CPU alta</text>
+</svg>

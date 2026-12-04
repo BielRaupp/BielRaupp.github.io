@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Consolas, 'Cascadia Mono', Menlo, monospace">
+  <!-- Imagem ilustrativa do projeto ApiFlask (não é print: a API não está hospedada) -->
+  <rect width="800" height="500" fill="#151515"/>
+  <g stroke="#2a2a2a" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+
+  <!-- Janela -->
+  <rect x="80" y="58" width="640" height="384" rx="3" fill="#1d1d1d" stroke="#333"/>
+  <path d="M80 98H720" stroke="#333"/>
+  <circle cx="104" cy="78" r="5" fill="#3a3a3a"/>
+  <circle cx="122" cy="78" r="5" fill="#3a3a3a"/>
+  <circle cx="140" cy="78" r="5" fill="#3a3a3a"/>
+  <text x="400" y="83" fill="#8a867f" font-size="13" text-anchor="middle">ApiFlask · REST API</text>
+
+  <!-- Requisição -->
+  <g font-size="16">
+    <rect x="108" y="118" width="56" height="26" rx="2" fill="#f0643a"/>
+    <text x="136" y="136" fill="#1a1a1a" font-weight="700" text-anchor="middle">POST</text>
+    <text x="178" y="136" fill="#f7f5f0">/auth/login</text>
+    <text x="692" y="136" fill="#7fbf7f" text-anchor="end">200 OK</text>
+  </g>
+  <path d="M108 160H692" stroke="#2e2e2e"/>
+
+  <!-- Resposta JSON -->
+  <g font-size="16" fill="#cfcbc2">
+    <text x="108" y="192">{</text>
+    <text x="132" y="220"><tspan fill="#f0643a">"sucesso"</tspan>: <tspan fill="#7fbf7f">true</tspan>,</text>
+    <text x="132" y="248"><tspan fill="#f0643a">"dados"</tspan>: {</text>
+    <text x="156" y="276"><tspan fill="#f0643a">"access_token"</tspan>: <tspan fill="#a8a49b">"eyJhbGciOiJIUzI1NiIs…"</tspan>,</text>
+    <text x="156" y="304"><tspan fill="#f0643a">"refresh_token"</tspan>: <tspan fill="#a8a49b">"eyJ0eXAiOiJKV1QiLC…"</tspan>,</text>
+    <text x="156" y="332"><tspan fill="#f0643a">"usuario"</tspan>: { <tspan fill="#f0643a">"id"</tspan>: <tspan fill="#7fbf7f">1</tspan>, … }</text>
+    <text x="132" y="360">},</text>
+    <text x="132" y="388"><tspan fill="#f0643a">"erro"</tspan>: <tspan fill="#7fbf7f">null</tspan></text>
+    <text x="108" y="416">}</text>
+  </g>
+</svg>
